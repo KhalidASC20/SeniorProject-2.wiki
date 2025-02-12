@@ -1,0 +1,1 @@
+The current stack is a simple html, css, javascript page hosted on github. In the future we will use React with Next.js and host on Vercel. Once implemented, the backend will use a PostgreSQL database to store resources and user information.
