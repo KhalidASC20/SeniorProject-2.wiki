@@ -5,6 +5,6 @@ More than 15,000 homes, businesses, and other buildings destroyed, worth billion
 
 ## What is SOS? ##
 
-SOS is a website designed to connect victims from the fires with resources. We have gathered and are still gathering all resources for those in seek of aid and for those who want to give aid.
+SOS is a website designed to connect victims from the fires with online resources. We have gathered and are still gathering all resources for those in seek of aid and for those who want to give aid.
 
 
