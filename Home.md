@@ -1,0 +1,1 @@
+LA Fire Resource is a website devoted to helping victims of LA fire recover.
